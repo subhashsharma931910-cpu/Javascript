@@ -79,3 +79,19 @@ console.log(Object.entries(tinderUser)); // [['id','123abc'], ['name','sammy'], 
 
 // hasOwnProperty(key): check karta hai ki yeh property is object mein hai ya nahi (true/false)
 console.log(tinderUser.hasOwnProperty('isloggedIn')); // true
+
+
+const course = {
+    coursename: "React JS",
+    price: "999",
+    courseInstructor: "Subhash Sharma"
+}
+
+
+// course.courseInstructor
+
+const {courseInstructor: instruction} = course;
+
+//  console.log(courseInstructor)
+console.log(instruction);
+
